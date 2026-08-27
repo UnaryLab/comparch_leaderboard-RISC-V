@@ -63,8 +63,8 @@ def generate_full_readme() -> str:
         "- Daniel Price (UCF)",
         "- Colin Maggard (UW-Madison)",
         "- Fabian Nunez (UCF)",
-        "- Angel Bercian (UCF)",
         "- Amulya Bhat (VITV/IITM/UCF)",
+        "- Angel Bercian (UCF)",
         "",
     ]
     return "\n".join(lines)
