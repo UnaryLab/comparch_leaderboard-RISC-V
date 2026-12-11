@@ -90,7 +90,7 @@ function parseFilename(filename) {
 
 // Fetch the generated file list, then load the CSVs
 async function loadAllData() {
-    const response = await fetch('database/files.json');
+    const response = await fetch(`database/files.json?cb=${Date.now()}`);
     if (!response.ok) {
         throw new Error(`Failed to fetch database/files.json: HTTP ${response.status}`);
     }
